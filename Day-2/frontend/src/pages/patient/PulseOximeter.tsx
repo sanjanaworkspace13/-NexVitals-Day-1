@@ -1,0 +1,4 @@
+import { HeartPulse, Info, Activity } from 'lucide-react'
+import WorkflowPage from '../../components/WorkflowPage'
+import { simulatedReadings } from '../../mock/workflow'
+export default function PulseOximeter() { const r=simulatedReadings.pulseOximeter; return <WorkflowPage step="10 / 10" title="Pulse oximeter test" description="Patient-facing screen for oxygen saturation and pulse-rate screening." back="/patient/test-selection"><div className="metric-pair"><article><HeartPulse/><span className="eyebrow">SIMULATED SpO₂</span><strong>{r.spo2}<small>%</small></strong><p>Oxygen saturation</p></article><article><Activity/><span className="eyebrow">SIMULATED PULSE</span><strong>{r.pulseRate}<small> bpm</small></strong><p>Pulse rate</p></article></div><div className="info-strip"><Info size={17}/> Sample values only. No pulse oximeter hardware is connected.</div></WorkflowPage> }

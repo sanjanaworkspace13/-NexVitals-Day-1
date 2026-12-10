@@ -1,0 +1,4 @@
+import { Activity, Info } from 'lucide-react'
+import WorkflowPage from '../../components/WorkflowPage'
+import { simulatedReadings } from '../../mock/workflow'
+export default function BloodPressure() { const r=simulatedReadings.bloodPressure; return <WorkflowPage step="09 / 10" title="Blood pressure test" description="Patient-facing screen for the blood pressure measurement step." back="/patient/test-selection"><div className="measurement-card"><div className="measurement-icon"><Activity/></div><span className="eyebrow">SIMULATED READING</span><div className="measurement-value">{r.systolic}<small> / {r.diastolic}</small></div><b>mmHg</b><div className="reading-status">Sample data · No device connected</div></div><div className="info-strip"><Info size={17}/> This reading is fictional and is not a medical result. Hardware integration is not included.</div></WorkflowPage> }

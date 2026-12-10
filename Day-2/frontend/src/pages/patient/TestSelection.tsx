@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom'
+import { Activity, ArrowUpRight, HeartPulse } from 'lucide-react'
+import WorkflowPage from '../../components/WorkflowPage'
+export default function TestSelection() { return <WorkflowPage step="08 / 10" title="Select a health test" description="Choose a screening module to view its patient-side interface." back="/patient/device-checklist"><div className="test-options"><Link to="/patient/blood-pressure" className="test-option"><span><Activity/></span><div><b>Blood Pressure Test</b><small>Blood pressure screening · Demo only</small></div><ArrowUpRight/></Link><Link to="/patient/pulse-oximeter" className="test-option"><span><HeartPulse/></span><div><b>Pulse Oximeter Test</b><small>Pulse rate and oxygen saturation · Demo only</small></div><ArrowUpRight/></Link></div></WorkflowPage> }
